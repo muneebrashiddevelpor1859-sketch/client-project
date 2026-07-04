@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+.about-title {
+  font-size: 4rem;
+  font-weight: 800;
+  text-align: center;
+  text-transform: uppercase;
+  font-family: 'Courier New', Courier, monospace;
+  letter-spacing: 4px;
+
+  /* Gradient Text */
+  background: linear-gradient(
+    90deg,
+    #00f5ff,
+    #7b2ff7,
+    #ff4ecd,
+    #00f5ff
+  );
+  background-size: 300% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+
+  /* Animation */
+  animation: gradientMove 5s linear infinite,
+             floatText 3s ease-in-out infinite;
+
+  cursor: default;
+  user-select: none;
+}
+
+/* Gradient Move */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 300% center;
+  }
+}
+
+/* Floating Effect */
+@keyframes floatText {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
