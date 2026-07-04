@@ -38,7 +38,7 @@ function Hero() {
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,#ff008055,transparent_45%),radial-gradient(circle_at_bottom_left,#7c3aed55,transparent_40%)]" />
       <div className="absolute inset-0 opacity-10 bg-[linear-gradient(#ffffff15_1px,transparent_1px),linear-gradient(to_right,#ffffff15_1px,transparent_1px)] bg-[size:50px_50px]" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 py-24 grid lg:grid-cols-2 gap-50 items-center">
+      <div className="relative z-10 max-w-8xl mx-auto px-6 lg:px-10 py-24 grid lg:grid-cols-2  items-center">
         {/* LEFT */}
         <div>
           <motion.span initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} className="inline-block px-5 py-2 rounded-full border border-pink-500/50 bg-pink-500/10 text-pink-400 uppercase tracking-[5px] text-xs">
